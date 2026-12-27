@@ -4,9 +4,11 @@
 
 **Adaptador de Dani · R9** · Prepara los recursos de la edición de Windows para jugar en R36S Max con controles físicos, guardado local y un perfil gráfico adaptado a la pantalla.
 
+**Estado en PortsDani · 100 % · Publicado**
+
 **[Descargar momodora-moonlit-farewell-r36s.zip](https://github.com/Riosporteador124/momodora-moonlit-farewell-r36s/releases/download/r36s-2026-12-27/momodora-moonlit-farewell-r36s.zip)** · [Lanzamientos](https://github.com/Riosporteador124/momodora-moonlit-farewell-r36s/releases)
 
-[Instalación](#instalación) · [Controles](#controles) · [Rendimiento](#compatibilidad-y-rendimiento) · [Partidas y ayuda](#partidas-y-diagnóstico) · [Código](#código-del-adaptador) · [Licencias](#licencias-y-créditos)
+[Instalación](#instalación) · [Controles](#controles) · [Rendimiento](#compatibilidad-y-rendimiento) · [Partidas y ayuda](#partidas-y-diagnóstico) · [Código](#código-del-adaptador) · [Contribuidores](#contribuidores) · [Licencias](#licencias-y-créditos)
 
 > Necesitas tu propia copia del juego. Descarga **momodora-moonlit-farewell-r36s.zip** en Releases. Los archivos automáticos «Source code» de GitHub solo contienen el repositorio. Respalda tus partidas y datos originales antes de instalar.
 
@@ -60,6 +62,15 @@ Las letras corresponden a la disposición habitual de R36S. Si tu firmware inter
 
 ## Compatibilidad y rendimiento
 
+| Recorrido en `Well01` | Medición en R36S Max |
+|---|---|
+| Primera prueba de 75 segundos | 34,91 FPS |
+| Segunda prueba de 75 segundos | 34,98 FPS |
+
+Ambos recorridos incluyeron movimiento, saltos y ataques. R9 reduce las copias de imagen y reparte el trabajo del motor entre varios núcleos. Al entrar por primera vez en una zona puede haber un tirón breve.
+
+Las cifras de la guía de PortsDani corresponden a estas escenas. El rendimiento puede variar según la zona, la temperatura y el firmware.
+
 **R9** · El perfil se diseñó para R36S Max. La superficie de salida es de 640 × 480 y el área de juego mide 640 × 360. Las bandas superior e inferior son normales en este perfil.
 
 - **Imagen** · Se desactivó el posprocesado de PC por un fallo de resplandor en la GPU de la Max. El brillo y las viñetas pueden diferir. El menú conserva los degradados y omite las partículas de los aros para evitar un recuadro blanco.
@@ -78,6 +89,8 @@ Las rutas de esta sección parten de `ports/momodoramf/`. Respalda **`saves/`** 
 | Aparece «Unity incorrecto» | Comprueba el instalador ARMv7 de Unity 2019.4.18f1. |
 | La preparación parece detenida | Consulta `reports/install.status` y el espacio libre antes de reiniciar. |
 | El juego vuelve a Ports | Guarda `reports/ports.log` antes de volver a abrirlo. Comprueba ARMv7, GLES 3 y el perfil gráfico. |
+
+Si falta el sonido, incluye en la incidencia las líneas de `momodoramf/reports/ports.log` que mencionen `momodoramf/audio` o `ALSA`.
 
 ## Verificar la descarga
 
@@ -110,9 +123,34 @@ La carpeta [src/](src/) recoge archivos del adaptador para consulta. El ZIP de R
 
 Para [informar de un problema](https://github.com/Riosporteador124/momodora-moonlit-farewell-r36s/issues), indica consola, firmware, versión del adaptador, edición de entrada y pasos para reproducirlo. Adjunta solo el fragmento pertinente del registro después de quitar datos personales. Evita subir archivos del juego o partidas.
 
+<details>
+<summary>Plantilla para informar de un problema</summary>
+
+```text
+Juego y revisión del adaptador —
+Modelo de consola y firmware —
+Versión del juego original —
+Preparación en consola o Windows —
+Instalación nueva o actualización —
+Zona, misión o menú donde ocurrió —
+Tiempo aproximado desde que abrí el juego —
+Pasos para repetir el problema —
+Resultado esperado y qué ocurrió —
+FPS medidos, si corresponde —
+Registro o captura adjunta —
+```
+
+</details>
+
+## Contribuidores
+
+- **[Dani](https://github.com/Riosporteador124)** · Autor y responsable de la adaptación.
+- **ChatGPT (OpenAI)** · Asistencia con IA en la revisión técnica y la documentación.
+- **Gemini (Google)** · Asistencia con IA en las optimizaciones de la revisión R9.
+
 ## Licencias y créditos
 
-**Adaptación de Dani (Riosporteador124)** · Proyecto independiente. Los nombres y recursos del juego pertenecen a sus respectivos titulares. Los avisos de cada componente se conservan por separado.
+Este proyecto es independiente. Los nombres y recursos del juego pertenecen a sus respectivos titulares. Los avisos de cada componente se conservan por separado.
 
 - **Herramientas** · [PortMaster-Unity](avisos/licenses/PortMaster-Unity.txt) de wild1walker y [Mono.Cecil](avisos/licenses/Mono.Cecil.txt) incluyen sus textos MIT. Consulta también [HLSLcc](avisos/licenses/HLSLcc.txt), [Python](avisos/licenses/Python.txt) y [7-Zip](avisos/licenses/7-Zip.txt).
 - **Gráficos, entrada y sistema** · [SDL2](avisos/licenses/SDL2.txt), [ARM Mali](avisos/licenses/libMali.txt), [libdrm](avisos/licenses/libdrm2.txt), [glibc](avisos/licenses/glibc.txt) y [libstdc++](avisos/licenses/libstdc++-armhf.txt).
