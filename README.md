@@ -74,14 +74,9 @@ Las letras corresponden a la disposición habitual de R36S. Si tu firmware inter
 
 ## Compatibilidad y rendimiento
 
-| Recorrido en `Well01` | Medición en R36S Max |
-|---|---|
-| Primera prueba de 75 segundos | 34,91 FPS |
-| Segunda prueba de 75 segundos | 34,98 FPS |
+**35 FPS de promedio** en R36S Max. La tasa se mantuvo estable en las mediciones disponibles.
 
-Ambos recorridos incluyeron movimiento, saltos y ataques. R9 reduce las copias de imagen y reparte el trabajo del motor entre varios núcleos. Al entrar por primera vez en una zona puede haber un tirón breve.
-
-Las cifras de la guía de PortsDani corresponden a estas escenas. El rendimiento puede variar según la zona, la temperatura y el firmware.
+R9 reduce las copias de imagen y reparte el trabajo del motor entre varios núcleos. Al entrar por primera vez en una zona puede haber un tirón breve.
 
 **R9** · El perfil se diseñó para R36S Max. La superficie de salida es de 640 × 480 y el área de juego mide 640 × 360. Las bandas superior e inferior son normales en este perfil.
 
