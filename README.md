@@ -1,18 +1,25 @@
-# Momodora Moonlit Farewell · R36S Max
+<h1 align="center">Momodora: Moonlit Farewell</h1>
+<p align="center"><strong>Port por Dani · R36S Max</strong><br>PC · R9 · 35 FPS</p>
+<p align="center">
+  <a href="https://github.com/Riosporteador124/momodora-moonlit-farewell-r36s/releases/tag/r36s-2026-12-27"><img src="portada.webp" width="620" alt="Dani · Momodora Moonlight Farewell · R36S Port"></a>
+</p>
+<p align="center">
+  <a href="https://github.com/Riosporteador124/momodora-moonlit-farewell-r36s/releases/download/r36s-2026-12-27/momodora-moonlit-farewell-r36s.zip"><img src="https://img.shields.io/badge/Descargar_port-ZIP-c81f35?style=for-the-badge" alt="Descargar port en ZIP"></a>
+  <a href="https://riosporteador124.github.io/ports-by-dani/#ports"><img src="https://img.shields.io/badge/Ports_by_Dani-Catálogo-24292f?style=for-the-badge" alt="Catálogo de Ports by Dani"></a>
+</p>
+<p align="center"><a href="#instalación">Instalación</a> · <a href="#controles">Controles</a> · <a href="#partidas-y-diagnóstico">Ayuda</a> · <a href="https://github.com/Riosporteador124/momodora-moonlit-farewell-r36s/releases/tag/r36s-2026-12-27">Ver release</a></p>
 
-![Dani · Momodora Moonlight Farewell · R36S Port](portada.webp)
+**Sistemas compatibles según Dani** · dArkOSClone · ArkOSClone · dArkOSRE · dArkOSEN · DavOS
 
-**Adaptador de Dani · R9** · Prepara los recursos de la edición de Windows para jugar en R36S Max con controles físicos, guardado local y un perfil gráfico adaptado a la pantalla.
+**Port de Dani · R9** · Prepara los recursos de la edición de Windows para jugar en R36S Max con controles físicos, guardado local y un perfil gráfico adaptado a la pantalla.
 
 **Estado en PortsDani · 100 % · Publicado**
-
-**[Descargar momodora-moonlit-farewell-r36s.zip](https://github.com/Riosporteador124/momodora-moonlit-farewell-r36s/releases/download/r36s-2026-12-27/momodora-moonlit-farewell-r36s.zip)** · [Lanzamientos](https://github.com/Riosporteador124/momodora-moonlit-farewell-r36s/releases)
 
 **[Comprar Momodora: Moonlit Farewell en Steam](https://store.steampowered.com/app/1747760/?l=spanish)**
 
 > **Antes de comprar** · R9 requiere la compilación `17222096` de Windows x64. Comprueba que tienes acceso a esa compilación, ya que Steam puede distribuir una versión más reciente.
 
-[Instalación](#instalación) · [Controles](#controles) · [Rendimiento](#compatibilidad-y-rendimiento) · [Partidas y ayuda](#partidas-y-diagnóstico) · [Código](#código-del-adaptador) · [Contribuidores](#contribuidores) · [Licencias](#licencias-y-créditos)
+[Rendimiento](#compatibilidad-y-rendimiento) · [Código](#código-del-port) · [Contribuidores](#contribuidores) · [Licencias](#licencias-y-créditos)
 
 > Necesitas tu propia copia del juego. Descarga **momodora-moonlit-farewell-r36s.zip** en Releases. Los archivos automáticos «Source code» de GitHub solo contienen el repositorio. Respalda tus partidas y datos originales antes de instalar.
 
@@ -21,13 +28,13 @@
 | Edición de entrada | Windows x64 · compilación 17222096 · Unity 2019.4.18f1 con Mono |
 | Firmware compatible | **DavOS** · Compatibilidad indicada por Dani |
 | Sistema | Linux AArch64, ARMv7, OpenGL ES 3 y texturas ASTC |
-| Adaptador | 146.3 MiB de descarga · 320.8 MiB descomprimido, sin contar tus datos |
+| Port | 146.3 MiB de descarga · 320.8 MiB descomprimido, sin contar tus datos |
 | Espacio de preparación | 6 GiB adicionales a los originales |
 | Carpeta de entrada | `ports/momodoramf/gamedata/` |
 
 ## Instalación
 
-1. Descomprime el adaptador en `ports/`. El archivo `.sh` y la carpeta `momodoramf/` deben quedar al mismo nivel.
+1. Descomprime el port en `ports/`. El archivo `.sh` y la carpeta `momodoramf/` deben quedar al mismo nivel.
 2. Copia desde Windows **las dos carpetas completas** indicadas abajo. Respeta mayúsculas y minúsculas. El ejecutable de Windows y sus complementos no son necesarios.
 3. Deja **6 GiB libres adicionales** a los datos originales en la unidad donde vas a preparar el juego. Elige uno de los dos métodos.
 
@@ -116,23 +123,23 @@ En Linux
 sha256sum momodora-moonlit-farewell-r36s.zip
 ```
 
-SHA-256 del adaptador · `9764fd57d835d3b4cce061da4646e5d50656ce023c74c09f93bcac090b404b86`
+SHA-256 del port · `9764fd57d835d3b4cce061da4646e5d50656ce023c74c09f93bcac090b404b86`
 
 </details>
 
-## Código del adaptador
+## Código del port
 
 [Lanzador](src/Momodora%20Moonlit%20Farewell.sh) · [Preparador](src/momodoramf/preparar.py) · [Sesión](src/momodoramf/launch.sh) · [Compatibilidad](src/momodoramf/compat/portcompat.sh)
 
-La carpeta [src/](src/) recoge archivos del adaptador para consulta. El ZIP de Releases incluye además los ejecutables, bibliotecas y herramientas de esta revisión.
+La carpeta [src/](src/) recoge archivos del port para consulta. El ZIP de Releases incluye además los ejecutables, bibliotecas y herramientas de esta revisión.
 
-Para [informar de un problema](https://github.com/Riosporteador124/momodora-moonlit-farewell-r36s/issues), indica consola, firmware, versión del adaptador, edición de entrada y pasos para reproducirlo. Adjunta solo el fragmento pertinente del registro después de quitar datos personales. Evita subir archivos del juego o partidas.
+Para [informar de un problema](https://github.com/Riosporteador124/momodora-moonlit-farewell-r36s/issues), indica consola, firmware, versión del port, edición de entrada y pasos para reproducirlo. Adjunta solo el fragmento pertinente del registro después de quitar datos personales. Evita subir archivos del juego o partidas.
 
 <details>
 <summary>Plantilla para informar de un problema</summary>
 
 ```text
-Juego y revisión del adaptador —
+Juego y revisión del port —
 Modelo de consola y firmware —
 Versión del juego original —
 Preparación en consola o Windows —
